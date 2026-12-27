@@ -1164,8 +1164,8 @@ def formatParentage(genus, dataset):
 		(i.e. contains the multiplication symbol). If so,
 		substitute for x to be consistent with the database."""
 
-		# TO DO: Check for the presence of symbols
-		return parent
+		different_genus, species, name = parent
+		return (different_genus, species, name.replace('×', 'x'))
 
 
 	# Make sure the fields are present
